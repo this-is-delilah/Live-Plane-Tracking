@@ -7,6 +7,5 @@ Code for my camera plane tracking engineering project.
 - installed Git v2.5.4.0
 - installed git-lfs v3.7.1
 - installed Python 3.14.4
-
-installed PyTorch "pip3 install torch torchvision --index-url https://download.pytorch.org/whl/cu130"
-installed Yolo "pip install git+https://github.com/ultralytics/ultralytics.git@main"
+- installed PyTorch "pip3 install torch torchvision --index-url https://download.pytorch.org/whl/cu130"
+- installed Yolo "pip install git+https://github.com/ultralytics/ultralytics.git@main"
